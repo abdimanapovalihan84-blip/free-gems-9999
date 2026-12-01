@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FREE GEMS 9999</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Arial,sans-serif;color:#f4f7ff;background:radial-gradient(circle at 50% 0,#20245c 0,#0b1024 48%,#070914 100%);display:grid;place-items:center;padding:22px}
+.card{width:min(100%,440px);padding:30px 24px;border:1px solid #4548a4;border-radius:25px;background:#111832eF;box-shadow:0 20px 70px #0009;text-align:center}
+.tag{display:inline-block;padding:7px 12px;border-radius:20px;background:#292d62;color:#aeb7ff;font-size:11px;letter-spacing:1.5px;font-weight:bold}
+h1{font-size:34px;margin:18px 0 8px;letter-spacing:-1px}.grad{background:linear-gradient(90deg,#54eaff,#a78bfa);-webkit-background-clip:text;color:transparent}
+p{color:#aab4d3;line-height:1.5;font-size:14px}.gem{font-size:76px;margin:14px 0;filter:drop-shadow(0 0 22px #44dfff);animation:float 2s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px) rotate(5deg)}}
+label{display:block;text-align:left;font-size:12px;color:#b9c3e4;margin:18px 0 8px}
+input,select{width:100%;padding:15px;border:1px solid #353e70;border-radius:12px;background:#0b1228;color:white;font-size:15px;outline:none}
+button{width:100%;margin-top:20px;padding:16px;border:0;border-radius:13px;background:linear-gradient(90deg,#20c8ee,#7965f6);color:#071020;font-size:15px;font-weight:900;letter-spacing:.5px;cursor:pointer}
+button:active{transform:scale(.98)}#result{display:none;margin-top:18px;padding:15px;border-radius:12px;background:#20284b;color:#dce4ff;line-height:1.5}
+small{display:block;margin-top:22px;color:#7783a8;font-size:11px}.bar{height:8px;background:#080d20;border-radius:20px;margin:14px 0;overflow:hidden;display:none}.fill{height:100%;width:0;background:linear-gradient(90deg,#28d8ef,#9c7bff);transition:width .2s}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="tag">FAN-MADE • PARODY</div>
+<h1><span class="grad">FREE GEMS</span><br>9999</h1>
+<div class="gem">💎</div>
+<p>Попробуй удачу и получи свои<br><b>9999 бесплатных гемов!</b></p>
+<form id="form">
+<label for="nickname">ТВОЙ ИГРОВОЙ НИК</label>
+<input id="nickname" maxlength="24" placeholder="Введи любой ник" required>
+<label for="amount">КОЛИЧЕСТВО ГЕМОВ</label>
+<select id="amount"><option>1000</option><option>5000</option><option selected>9999</option><option>15000</option></select>
+<button type="submit">ПОЛУЧИТЬ ГЕМЫ ✨</button>
+</form>
+<div class="bar" id="bar"><div class="fill" id="fill"></div></div>
+<div id="result" role="status"></div>
+<small>Шуточный фан-сайт. Неофициальный проект — настоящие игровые гемы не выдаются. Не вводи пароли.</small>
+</main>
+<script>
+const form=document.getElementById('form'),bar=document.getElementById('bar'),fill=document.getElementById('fill'),result=document.getElementById('result');
+form.addEventListener('submit',e=>{
+ e.preventDefault();const nick=document.getElementById('nickname').value.trim();if(!nick)return;
+ form.querySelector('button').disabled=true;form.querySelector('button').textContent='ПРОВЕРЯЕМ...';bar.style.display='block';result.style.display='none';fill.style.width='0%';
+ let n=0;const timer=setInterval(()=>{n+=10;fill.style.width=n+'%';if(n>=100){clearInterval(timer);result.style.display='block';result.innerHTML='🎉 <b>'+nick.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))+'</b>, проверка завершена!<br>Ошибка: сервер гемов убежал за пиццей 🍕<br><b>Это шутка — сайт не выдаёт настоящие гемы.</b>';form.querySelector('button').disabled=false;form.querySelector('button').textContent='ПОПРОБОВАТЬ ЕЩЁ РАЗ';}}
+ ,160);
+});
+</script>
+</body></html>
